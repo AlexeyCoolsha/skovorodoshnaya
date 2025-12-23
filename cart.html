@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/styles.min.css" />
+    <link rel="stylesheet" href="./assets/css/cart.min.css" />
+    <link
+      rel="shortcut icon"
+      href="/assets/img/favicon/favicon.ico"
+      type="image/x-icon"
+    />
+    <link
+      rel="icon"
+      href="/assets/img/favicon/favicon-32x32.png"
+      type="image/png"
+    />
+    <link
+      rel="icon"
+      href="/assets/img/favicon/favicon-16x16.png"
+      type="image/png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/img/favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="/assets/img/favicon/site.webmanifest" />
+    <meta name="theme-color" content="#2c2713" />
+    <title>Корзина – СковородоШная</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo">
+          <a href="./" class="link">
+            <img src="./assets/img/logo-min.png" alt="СковородоШная" />
+          </a>
+        </div>
+        <nav class="nav">
+          <div class="nav__top">
+            <span>Колобова 34 / 1</span>
+            <p>Пн - ВС 11:00 - 23:00</p>
+            <a href="tel:+79107429793" class="link">+7 (910) 742-97-93</a>
+          </div>
+          <div class="nav__bottom">
+            <div class="nav__links">
+              <a href="./" class="header-link">На главную</a>
+            </div>
+            <button class="cart-btn">
+              <img
+                src="./assets/img/pan-icon.png"
+                alt="Иконка сковородки"
+                class="cart-img"
+              />
+              <span id="cart-count" class="cart-count">0</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+      <img src="./assets/img/divider.png" alt="разделитель" class="divider" />
+    </header>
+    <div class="container">
+      <h2>Корзина</h2>
+      <div id="cart-items"></div>
+
+      <div class="cart-summary">
+        <p>Итого: <span id="cart-total">0 руб.</span></p>
+        <a href="./order.html" id="checkout-btn" class="btn">
+          Перейти к оформлению заказа
+        </a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 СковородоШная. Все права защищены.</p>
+    </footer>
+
+    <script type="module" src="./js/cart.js"></script>
+  </body>
+</html>

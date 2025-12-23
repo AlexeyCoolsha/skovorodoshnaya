@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/css/styles.min.css" />
+    <link rel="stylesheet" href="./assets/css/cart.min.css" />
+    <link
+      rel="shortcut icon"
+      href="/assets/img/favicon/favicon.ico"
+      type="image/x-icon"
+    />
+    <link
+      rel="icon"
+      href="/assets/img/favicon/favicon-32x32.png"
+      type="image/png"
+    />
+    <link
+      rel="icon"
+      href="/assets/img/favicon/favicon-16x16.png"
+      type="image/png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/assets/img/favicon/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="/assets/img/favicon/site.webmanifest" />
+    <meta name="theme-color" content="#2c2713" />
+    <title>Оформление заказа – СковородоШная</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo">
+          <a href="./" class="link">
+            <img src="./assets/img/logo-min.png" alt="СковородоШная" />
+          </a>
+        </div>
+        <nav class="nav">
+          <div class="nav__top">
+            <span>Колобова 34 / 1</span>
+            <p>Пн - ВС 11:00 - 23:00</p>
+            <a href="tel:+79107429793" class="link">+7 (910) 742-97-93</a>
+          </div>
+          <div class="nav__bottom">
+            <div class="nav__links">
+              <a href="./" class="header-link">На главную</a>
+            </div>
+            <button class="cart-btn">
+              <img
+                src="./assets/img/pan-icon.png"
+                alt="Иконка сковородки"
+                class="cart-img"
+              />
+              <span id="cart-count" class="cart-count">0</span>
+            </button>
+          </div>
+        </nav>
+      </div>
+      <img src="./assets/img/divider.png" alt="разделитель" class="divider" />
+    </header>
+
+    <h1 class="title" style="text-align: center">Оформление заказа</h1>
+    <div class="order">
+      <div class="order__inner">
+        <div class="order__left">
+          <div class="customer">
+            <div class="customer__inner">
+              <div class="contacts">
+                <h2 class="customer-title">Контактные данные</h2>
+                <div class="customer__grid">
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="name"
+                    placeholder="Имя"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="phone"
+                    placeholder="Телефон"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="adress">
+                <h2 class="customer-title">Адрес доставки</h2>
+                <div class="customer__grid">
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="street"
+                    placeholder="Улица"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="building"
+                    placeholder="Дом"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="flat"
+                    placeholder="Квартира"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="corpus"
+                    placeholder="Корпус"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="entrance"
+                    placeholder="Подъезд"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="floor"
+                    placeholder="Этаж"
+                  />
+                  <input
+                    class="customer-input"
+                    type="text"
+                    id="code"
+                    placeholder="Домофон"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="comment__inner">
+              <h2 class="customer-title">Комментарий к заказу</h2>
+              <div class="customer__grid customer__grid-comment">
+                <textarea
+                  name="comment"
+                  id="comment"
+                  class="comment-textarea"
+                  placeholder="Комментарий"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="details">
+              <div class="details__inner">
+                <div class="customer__grid">
+                  <div class="persons">
+                    <h2 class="customer-title">Количество персон</h2>
+                    <input
+                      class="customer-input"
+                      type="number"
+                      id="persons"
+                      placeholder="Количество персон"
+                    />
+                  </div>
+                  <div class="payment">
+                    <h2 class="customer-title">Способ оплаты</h2>
+
+                    <label class="custom-radio">
+                      <input
+                        type="radio"
+                        name="payment"
+                        id="cash"
+                        value="Наличные"
+                        checked
+                      />
+                      <span class="custom-radio-checkmark"></span>
+                      Наличные
+                    </label>
+                    <label class="custom-radio">
+                      <input
+                        type="radio"
+                        name="payment"
+                        id="noncash"
+                        value="Переводом"
+                      />
+                      <span class="custom-radio-checkmark"></span>
+                      Переводом
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="btn cart-button cart-button_send"
+              onclick="sendOrder()"
+            >
+              Оформить заказ
+            </button>
+          </div>
+        </div>
+        <div class="order__right">
+          <div class="cart">
+            <div class="cart__inner">
+              <div id="cart-items"></div>
+
+              <div class="cart-summary">
+                <p>Итого: <span id="cart-total">0 руб.</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 СковородоШная. Все права защищены.</p>
+    </footer>
+
+    <script type="module" src="../js/cart.js"></script>
+    <script src="../js/sendorder.js"></script>
+  </body>
+</html>

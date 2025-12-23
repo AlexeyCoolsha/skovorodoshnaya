@@ -1,0 +1,63 @@
+html {
+  min-height: 92vh;
+  position: relative;
+}
+.cart {
+  &-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #ddd;
+    &_right {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 150px;
+      width: 100%;
+    }
+    &-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+  }
+  &-summary {
+    text-align: right;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+}
+
+.qty-btn {
+  background: #eee;
+  border: 1px solid #ccc;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+h2 {
+  text-align: center;
+  font-size: 36px;
+}
+
+.header {
+  margin-bottom: 50px;
+  .nav__bottom {
+    width: 50%;
+  }
+}
+
+.empty-cart {
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.footer {
+  position: absolute;
+  bottom: -100px;
+  left: 0;
+  width: 100%;
+}

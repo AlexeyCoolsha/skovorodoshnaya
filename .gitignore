@@ -1,0 +1,6 @@
+# Игнорировать файл с токенами
+/js/config.js
+
+# Игнорировать конкретный HTML файл в корне
+yandex_797cd0a8d5e8e636.html
+googledeb92735ca494bd3.html
